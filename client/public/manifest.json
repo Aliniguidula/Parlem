@@ -1,0 +1,18 @@
+{
+  "name": "Parlem – Language Exchange",
+  "short_name": "Parlem",
+  "description": "Connect with local language exchange partners",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFF8F2",
+  "theme_color": "#E8623A",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/Parlem Logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
